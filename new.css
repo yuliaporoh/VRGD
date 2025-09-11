@@ -1,0 +1,40 @@
+html {
+background-color:#F9F9E3; 
+padding: 30px 30px;
+p {
+color:#235B14;
+}
+h2 {
+font-size: 2em;
+background-color: #a532c2;
+padding: 10px 10px 10px 10px;
+color: #ebcef2;
+
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+}
+
+body{
+padding:0 025px;
+background-image: url(./images/ris.svg);
+}
+
+.red1{
+color: #2b003d;
+}
+
+#blue1 {
+color: blue;
+font-size: 1.2em;
+}
+h1 {
+  font-family: "Pacifico", cursive;
+  font-weight: 600;
+  font-style: normal;
+padding: 20px 0;
+font-size: 3em;
+color: #2b003d;
+}
