@@ -1,3 +1,31 @@
+@font-face {
+  font-family: 'PTSans';
+  src: url('fonts/PTSansRegular.woff2') format('woff2'),
+       url('fonts/PTSansRegular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'PTSans';
+  src: url('fonts/PTSansItalic.woff2') format('woff2'),
+       url('fonts/PTSansItalic.woff') format('woff');
+  font-weight: normal;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'PTSans';
+  src: url('fonts/PTSansBold.woff2') format('woff2'),
+       url('fonts/PTSansBold.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'PTSans';
+  src: url('fonts/PTSansBoldItalic.woff2') format('woff2'),
+       url('fonts/PTSansBoldItalic.woff') format('woff');
+  font-weight: bold;
+  font-style: italic;
+} 
 /* сброс стилей браузера */
 html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp,small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend,
 table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, 
@@ -7,7 +35,6 @@ time, mark, audio, video {
 	padding: 0;
 	border: 0;
 	font-size: 100%;
-	/*font: inherit;*/
 	vertical-align: baseline;
 }
 article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
@@ -21,7 +48,7 @@ ol {
 	list-style: decimal;
 }
 ul {
-	padding-left: 1.4em
+	padding-left: 1.4em;
 	list-style: square;
 }
 table {
@@ -29,78 +56,71 @@ table {
 	border-spacing: 0;
 } 
 /* конец кода сброса стилей браузера */
-
-/* простой двухколончный макет  */
-body {
-	color: #ff006e;
-	font-family: "Advent Pro", serif;
-	padding-top: 140px;
-	background: #CDE6FF url(images/okak.svg) repeat-x;
-	background-size: 10% 150px;
-	max-width: 700px;
-	margin: 0 auto;
+html {
+	font-family: PTSans, sans-serif;
+	font-size: 62.5%;
+	background: rgb(225,238,253);
 }
-
 .main {
-	float: left;
-	width: 75%;
-	color: #9e0059;
-	background-color: #a2d2ff;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 0 10px;
+	border: 20px solid white;
+	background: transparent url(../images/banner.jpg) repeat-x;
 }
-.sidebar {
-	margin-left: 75%;
-	padding: 15px;
-	background: #fff0f3;
-	color: #a4133c;
+.main h1 {
+	color: #f9c74f;
+	font-family: "Press Start 2P", sans-serif;
+	font-size: 3em;
+	text-shadow: 4px 4px 10px #ffffff;
+	margin-top: 80px;
 }
-
-h1 {
-	font-size: 2.8em;
-	font-family: "Advent Pro", Arial, sans-serif;
-	margin-bottom: 15px;
-	color: #1982c4
+.main h1 strong {
+	font-size: 100px;
+	color: #fdffb6;
+	line-height: 1;
+	margin-right: -.5em;
 }
-
-h2 {
-	font-size: 2em;
-	color: #AFC3D6;
-	margin-bottom: 5px;
-
-}
-
 .main h2 {
-	color: #6a4c93;
-	border-bottom: 4px blue solid;
-	background: url(images/flower.svg) no-repeat;
-	padding: 0 0 10px 0;
-	background-size: 190% 40px;
+	font: normal 3em "Press Start 2P";
+	color: #42a5f5;
+	margin-top: 200px;
 }
-a {
-	color: #dd2d4a;
-}
-a:visited {
-	color: #8ac926;
-}	
-a:hover {
-	color: #dd2d4a;
+.main h3 {
+	color: #d81159;
+	font: "Prosto One";
+	font-size: 3em;
 	font-weight: bold;
-	font-size: 1em;
-	padding: 1px;
-	background-color: #cbeef3;
-}
-
-.main p {
-	color: #03045e;
-	font-family: "Advent Pro", serif;
-	font-size: 1.1em;
-	line-height: 150%;
+	margin-top: 25px;
 	margin-bottom: 10px;
-	
 }
-.main .intro {
-	color: #03045e;
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 1.3em;
-	margin-left: 0;
-	margin-bottom: 15px;
+.main p {
+	font-size: 1.8em;
+	line-height: 1.5;
+	margin-left: 150px;
+	margin-right: 50px;
+	margin-bottom: 10px;
+}
+.main p::first-line {
+	font: "Prosto One", sans-serif;
+	color: #ff0a54;
+}
+.main ul {
+	margin: 50px 0 25px 50px;
+	width: 25%;
+	float: right;
+}
+.main li {
+	color: #f01c70;
+	font-size: 1.5em;
+	margin-bottom: 10px;
+}
+.main .byline {
+	font-size: 1.6em;
+	margin: 5px 0 25px 50px;
+}
+.main .byline strong {
+	color: #d81159;
+	text-transform: uppercase;
+	margin-left: 11px;
 }
