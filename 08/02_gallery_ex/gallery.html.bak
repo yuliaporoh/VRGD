@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Галерея CosmoFarmer</title>
+<link href="styles1.css" rel="stylesheet">
+</head>
+<body>
+<div class="content">
+  <h1>Фотогалерея заповедников России </h1>
+  <p class="intro">В России имеется 111 государственных природных заповедников, а также большое количество национальных парков и заказников, которые вместе формируют обширную систему особо охраняемых природных территорий. Самым первым из них был Баргузинский заповедник, созданный в 1916 году для сохранения соболя. Среди других известных заповедников — Байкальский, Алтайский, Кроноцкий, Кавказский и Большой Арктический. 
+ </p>
+  <div class="gallery">
+    <figure>
+       <img src="../images/baikal.jpg" alt="Ковровое покрытие" width="300" height="200">
+      <figcaption>Рисунок 1: Озеро Байкал</figcaption>
+    </figure>
+    <figure>
+       <img src="../images/kosa.jpg" alt="Натуральная трава" width="300" height="200">
+      <figcaption>Рисунок 2: Курсшкая коса</figcaption>
+    </figure>
+    <figure>
+       <img src="../images/vrang.jpg" alt="Голубой Кентукки" width="300" height="200">
+      <figcaption>Рисунок 3: Остров Врангеля </figcaption>
+    </figure>
+    <figure>
+       <img src="../images/arct.jpg" alt="Тина африканская" width="300" height="200">
+      <figcaption>Рисунок 4: Большой Арктический заповедник </figcaption>
+    </figure>
+    <figure>
+       <img src="../images/cron.jpg" alt="Олдскульный ковер" width="300" height="200">
+      <figcaption>Рисунок 5: Кроноцкий заповедник </figcaption>
+    </figure>
+    <figure>
+       <img src="../images/dal.jpg" alt="Фотопокрытие" width="300" height="200">
+      <figcaption>Рисунок 6: Дальневосточный морской заповедник </figcaption>
+    </figure>
+  </div>
+  <p class="copyright">Собственность 2015, CosmoFarmer.com </p>
+</div>
+</body>
+</html>
